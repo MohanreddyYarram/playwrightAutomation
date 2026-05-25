@@ -1,0 +1,16 @@
+{
+  "name": "playrightautomation",
+  "version": "1.0.0",
+  "description": "Playright",
+  "keywords": [
+    "js",
+    "node.js"
+  ],
+  "license": "ISC",
+  "author": "Mohan Reddy",
+  "type": "commonjs",
+  "main": "hello.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
